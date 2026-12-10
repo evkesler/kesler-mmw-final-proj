@@ -51,7 +51,7 @@ nav a.active {
 
 /* ---------- Main content ---------- */
 main {
-  max-width: 720px;
+  max-width: 850px;
   margin: 0 auto;
   padding: 2.5rem 1.5rem 4rem;
 }
@@ -191,4 +191,37 @@ main.wide { max-width: 1000px; }
 
 @media (max-width: 600px) {
   #map { height: 400px; }
+}
+
+
+/* ---------- Home page hero image ---------- */
+.hero img {
+  display: block;
+  max-width: 200px;  /* change this number to make the image bigger or smaller */
+  width: 100%;       /* on narrow screens, shrink to fit */
+  height: auto;
+  margin: 1.5rem 0;
+}
+
+
+/* Image on the left, bullet points on the right */
+.hero-row {
+  display: flex;
+  align-items: center;  /* vertically center the bullets next to the image */
+  gap: 2rem;
+  margin: 1.5rem 0;
+}
+.hero-row img {
+  width: 400px;         /* change this number to resize the image */
+  flex: none;           /* don't let the flex layout stretch or shrink it */
+  max-width: 100%;
+  margin: 0;
+}
+.hero-row ul {
+  margin: 0;
+  flex: 1;              /* let the list stretch to fill the rest of the row */
+}
+
+@media (max-width: 700px) {
+  .hero-row { flex-direction: column; align-items: flex-start; }
 }

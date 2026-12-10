@@ -8,10 +8,10 @@
 // ======================================================================
 const locations = [
   { name: "Badshahi Mosque",   lat: 31.5880, lng: 74.3106, page: "locations/location1.html", label: "left"   },
-  { name: "Lahore Fort",       lat: 31.5882, lng: 74.3152, page: "locations/location2.html", label: "right"  },
-  { name: "Minar-e-Pakistan",  lat: 31.5925, lng: 74.3095, page: "locations/location3.html", label: "top"    },
-  { name: "Wazir Khan Mosque", lat: 31.5830, lng: 74.3236, page: "locations/location4.html", label: "bottom" },
-  { name: "Shalimar Gardens",  lat: 31.5858, lng: 74.3820, page: "locations/location5.html", label: "right"  },
+  { name: "Data Darbar",       lat: 31.5785024371449, lng: 74.30409929589051, page: "locations/location2.html", label: "right"  },
+  { name: "Darbar of Sakhi Madho Lal Hussain",  lat: 31.588548177709374, lng: 74.37486749657329, page: "locations/location3.html", label: "top"    },
+  { name: "", lat: 31.5830, lng: 74.3236, page: "locations/location4.html", label: "bottom" },
+  { name: "",  lat: 31.5858, lng: 74.3820, page: "locations/location5.html", label: "right"  },
 ];
 
 // ======================================================================
@@ -40,4 +40,5 @@ const markers = locations.map((loc) => {
 });
 
 // Zoom the map so all pins fit on screen
-map.fitBounds(L.featureGroup(markers).getBounds().pad(0.2));
+//map.fitBounds(L.featureGroup(markers).getBounds().pad(0.2));
+map.setView([31.587, 74.34], 13);

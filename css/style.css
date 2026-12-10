@@ -162,3 +162,33 @@ footer {
   nav a { margin: 0 1rem 0 0; }
   .hero h2 { font-size: 1.6rem; }
 }
+
+
+/* ---------- Map page (paste this at the bottom of css/style.css) ---------- */
+main.wide { max-width: 1000px; }
+
+#map {
+  height: 520px;
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.leaflet-marker-icon { cursor: pointer; }
+
+.pin-label {
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.back-link {
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  #map { height: 400px; }
+}

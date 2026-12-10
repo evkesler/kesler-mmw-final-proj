@@ -290,3 +290,34 @@ nav .dropdown-menu a {
 }
 
 .text-image > ul { flex: 1; margin: 0; }   /* a list beside an image fills the remaining space */
+
+/* Image with a button underneath it */
+.image-col { flex: none; max-width: 100%; text-align: center; }  /* centers the button */
+.image-col img { display: block; margin-bottom: 2rem; }  /* space between image and button */
+
+
+/* Qawwali section on location 2: image + button float right, bullets wrap around them
+   and then run the full width once they pass below the button */
+.text-wrap { display: flow-root; margin: 1rem 0; }
+.text-wrap .image-col {
+  float: right;
+  width: 400px;            /* change this number to resize the image */
+  max-width: 50%;
+  margin: 1.5rem 0 1rem 2rem;   /* top margin moves the image down; the left one is the gap to the bullets */
+  text-align: center;
+}
+.text-wrap .image-col img { width: 100%; height: auto; border-radius: 6px; }
+
+@media (max-width: 700px) {
+  .text-wrap .image-col { float: none; width: 100%; max-width: 100%; margin: 0 0 1rem; }
+}
+
+/* Video and Lyrics buttons side by side */
+.link-buttons {
+  display: flex;
+  flex-wrap: wrap;           /* on very narrow screens, the second button drops below */
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+.text-wrap .image-col img { margin-bottom: 0; }  /* no button under the image any more */

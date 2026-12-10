@@ -14,6 +14,16 @@
     <nav>
       <a href="index.html">Home</a>
       <a href="map.html" class="active">Map</a>
+      <div class="dropdown">
+        <button type="button" class="dropbtn">Locations &#9662;</button>
+        <div class="dropdown-menu">
+          <a href="locations/location1.html">Badshahi Mosque</a>
+          <a href="locations/location2.html">Lahore Fort</a>
+          <a href="locations/location3.html">Minar-e-Pakistan</a>
+          <a href="locations/location4.html">Wazir Khan Mosque</a>
+          <a href="locations/location5.html">Shalimar Gardens</a>
+        </div>
+      </div>
       <a href="about.html">About</a>
       <a href="sources.html">Sources</a>
     </nav>
@@ -25,9 +35,6 @@
     <div id="map"></div>
   </main>
 
-  <footer>
-    <p>Created for [Course Name], [Semester Year].</p>
-  </footer>
 
   <!-- Leaflet map library (code), then your map settings -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>

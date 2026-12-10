@@ -8,10 +8,10 @@
 // ======================================================================
 const locations = [
   { name: "Badshahi Mosque",   lat: 31.5880, lng: 74.3106, page: "locations/location1.html", label: "left"   },
-  { name: "Data Darbar",       lat: 31.5785024371449, lng: 74.30409929589051, page: "locations/location2.html", label: "right"  },
+  { name: "Data Darbar",       lat: 31.5785024371449, lng: 74.30409929589051, page: "locations/location2.html", label: "left"   },
   { name: "Darbar of Sakhi Madho Lal Hussain",  lat: 31.588548177709374, lng: 74.37486749657329, page: "locations/location3.html", label: "top"    },
-  { name: "", lat: 31.5830, lng: 74.3236, page: "locations/location4.html", label: "bottom" },
-  { name: "",  lat: 31.5858, lng: 74.3820, page: "locations/location5.html", label: "right"  },
+  { name: "Grand Masjid Bahria Town", lat: 31.368134506547996, lng: 74.18529453821048, page: "locations/location4.html", label: "right" },
+  { name: "Wazir Khan Mosque", lat: 31.583453827916713, lng: 74.3236574112328, page: "locations/location5.html", label: "bottom" },
 ];
 
 // ======================================================================

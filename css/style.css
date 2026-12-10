@@ -278,7 +278,7 @@ nav .dropdown-menu a {
 }
 .text-image p { flex: 1; margin: 0; }   /* text takes the remaining space */
 .text-image img {
-  width: 250px;          /* change this number to resize the image */
+  width: 400px;          /* change this number to resize the image */
   flex: none;
   max-width: 100%;
   height: auto;

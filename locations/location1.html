@@ -7,6 +7,13 @@
   <title>Badshahi Mosque | Kesler MMW final</title>
   <!-- ../ means "go up one folder", because this page is inside locations/ -->
   <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .list-with-image { display: flex; align-items: flex-start; justify-content: space-between; gap: 1.5rem; }
+    .list-with-image ul { flex: 1; }
+    .image-stack { flex: none; display: flex; flex-direction: column; gap: 1rem; width: 500px; max-width: 50%; }
+    .image-stack img { width: 100%; height: auto; }
+    .image-small { flex: none; margin-top: 3rem; width: 500px; max-width: 50%; height: auto; }  /* change this number to resize */
+  </style>
 </head>
 <body>
   <header>
@@ -30,12 +37,33 @@
   <main>
     <article>
       <a class="back-link" href="../map.html">&larr; Back to map</a>
-      <h2>Badshahi Mosque: Adhan</h2>
-      <p class="eyebrow">Lahore &middot; Date built or era</p>
+      <h1>Badshahi Mosque: Adhan</h1>
+      <div class="list-with-image">
+        <ul>
+          <li>Finished construction in 1673, iconic example of Mughal-era architecture</li>
+          <li>Second-largest mosque in Pakistan</li>
+          <li>Features large courtyard in front of main prayer hall and eight minarets</li>
+          <ul>
+            <li>four minarets surrounding entire complex, four surrounding main hall</li>
+          </ul>
+        </ul>
+        <div class="image-stack">
+          <img src="../images/Badshahi-Mosque.jpg" alt="Badshahi Mosque in the evening">
+        </div>
+      </div>
 
-      <figure>
-        <img src="../images/location1.jpg" alt="Describe the image">
-      </figure>
+      <div>
+        <h2>Adhan Maghrib</h2>
+        <div class="link-button">
+          <a class="button" href="https://www.youtube.com/watch?v=iJ7jod2ZclQ" target="_blank" rel="noopener">Video</a>
+        </div>
+        <div class="list-with-image">
+          <ul>
+            <li></li>
+          </ul>
+          <img class="image-small" src="../images/Badshahi-Mosque-inside.JPG" alt="Inside of Badshahi Mosque">
+        </div>
+      </div>
 
       
     </article>

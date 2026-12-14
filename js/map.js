@@ -9,8 +9,8 @@
 const locations = [
   { name: "Badshahi Mosque",   lat: 31.5880, lng: 74.3106, page: "locations/location1.html", label: "left"   },
   { name: "Data Darbar",       lat: 31.5785024371449, lng: 74.30409929589051, page: "locations/location2.html", label: "left"   },
-  { name: "Darbar of Sakhi Madho Lal Hussain",  lat: 31.588548177709374, lng: 74.37486749657329, page: "locations/location3.html", label: "top"    },
-  { name: "Grand Masjid Bahria Town", lat: 31.368134506547996, lng: 74.18529453821048, page: "locations/location4.html", label: "right" },
+  { name: "Hazuri Bagh",  lat: 31.58857617919333, lng: 74.31182949589078, page: "locations/location3.html", label: "top"    },
+  { name: "Shrine of Shah Jamal", lat: 31.529814271386147, lng: 74.32899259798882, page: "locations/location4.html", label: "right" },
   { name: "Wazir Khan Mosque", lat: 31.583453827916713, lng: 74.3236574112328, page: "locations/location5.html", label: "bottom" },
 ];
 
@@ -30,7 +30,9 @@ const markers = locations.map((loc) => {
 
   // Always-visible label next to each pin
   const side = loc.label || "right";
-  const offsets = { right: [12, -18], left: [-12, -18], top: [0, -40], bottom: [0, 2] };
+  // Leaflet's default pin is 25x41px and adds its own tooltip anchor of (16, -28),
+  // so these offsets cancel that out and put each label's arrow right at the pin.
+  const offsets = { right: [-2, 8], left: [-30, 8], top: [-16, -15], bottom: [-16, 30] };
   marker.bindTooltip(loc.name, { permanent: true, direction: side, offset: offsets[side] || offsets.right, className: "pin-label" });
 
   // Clicking the pin opens that location's page
@@ -40,5 +42,6 @@ const markers = locations.map((loc) => {
 });
 
 // Zoom the map so all pins fit on screen
-//map.fitBounds(L.featureGroup(markers).getBounds().pad(0.2));
-map.setView([31.587, 74.34], 13);
+map.fitBounds(L.featureGroup(markers).getBounds().pad(0.1));
+// Nudge the view south (positive y = down) so the pins sit a little higher on screen
+map.panBy([0, -40], { animate: false });
